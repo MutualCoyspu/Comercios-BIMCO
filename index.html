@@ -6,6 +6,71 @@
   <title>Beneficios y Reintegros | bimco - Mutual Coyspu</title>
   <meta name="description" content="Consultá los comercios adheridos, descuentos y reintegros vigentes pagando con bimco, la billetera virtual de Mutual Coyspu en Marcos Juárez." />
 
+  <!-- SEO técnico y Favicon -->
+  <link rel="canonical" href="https://bimco.com.ar" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#173827" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content="bimco - Mutual Coyspu" />
+  <meta property="og:title" content="Beneficios y Reintegros con bimco | Mutual Coyspu" />
+  <meta property="og:description" content="Consultá los comercios adheridos, descuentos y reintegros vigentes pagando con bimco en Marcos Juárez." />
+  <meta property="og:url" content="https://bimco.com.ar" />
+  <meta property="og:image" content="https://bimco.com.ar/img/og-beneficios-bimco.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Beneficios y Reintegros con bimco" />
+  <meta name="twitter:description" content="Comercios adheridos y reintegros diarios con bimco en Marcos Juárez." />
+  <meta name="twitter:image" content="https://bimco.com.ar/img/og-beneficios-bimco.jpg" />
+
+  <!-- Datos Estructurados (SEO Local) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FinancialService",
+    "name": "bimco - Mutual Coyspu",
+    "description": "Billetera virtual de Mutual Coyspu con beneficios y reintegros en comercios adheridos de Marcos Juárez.",
+    "url": "https://bimco.com.ar",
+    "logo": "https://bimco.com.ar/web-app-manifest-512x512.png",
+    "areaServed": {
+      "@type": "City",
+      "name": "Marcos Juárez",
+      "addressRegion": "Córdoba",
+      "addressCountry": "AR"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Italia 160",
+      "addressLocality": "Marcos Juárez",
+      "addressRegion": "Córdoba",
+      "postalCode": "X2580AJB",
+      "addressCountry": "AR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:30",
+        "closes": "13:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "15:00",
+        "closes": "17:30"
+      }
+    ]
+  }
+  </script>
+
   <!-- Tipografía Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -141,8 +206,9 @@
         <div class="relative">
           <label for="search-input" class="sr-only">Buscar comercio o rubro</label>
           <div class="pointer-events-none absolute inset-y-0 left-0 pl-4 flex items-center text-bimco-muted">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z" />
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.34-4.34" />
             </svg>
           </div>
           <input
@@ -256,9 +322,10 @@
 
     <!-- Estado de Error de Red o CSV Vacío -->
     <div id="error-state" class="hidden bg-white rounded-[20px] border border-bimco-border shadow-card p-8 sm:p-12 text-center max-w-lg mx-auto">
-      <div class="w-14 h-14 mx-auto rounded-2xl bg-bimco-bg text-bimco-dark flex items-center justify-center mb-4">
-        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+      <div class="w-14 h-14 mx-auto rounded-2xl bg-bimco-bg text-bimco-muted flex items-center justify-center mb-4">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.34-4.34" />
         </svg>
       </div>
       <h2 id="error-title" class="text-xl font-extrabold text-bimco-dark mb-2">
@@ -356,6 +423,21 @@
       </div>
     </div>
   </footer>
+
+  <!-- =========================================================
+       BOTÓN FLOTANTE: VOLVER AL INICIO
+       ========================================================= -->
+  <button
+    id="back-to-top-btn"
+    type="button"
+    aria-label="Volver al inicio"
+    title="Volver arriba"
+    class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 w-12 h-12 rounded-full bg-bimco-dark text-bimco-lime hover:bg-bimco-lime hover:text-bimco-dark border border-white/15 shadow-cardHover flex items-center justify-center transition-all duration-200 opacity-0 translate-y-3 invisible pointer-events-none focus:outline-none focus:ring-2 focus:ring-bimco-lime focus:ring-offset-2"
+  >
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+    </svg>
+  </button>
 
   <!-- =========================================================
        LÓGICA JAVASCRIPT (FETCH CSV, PARSEO, FILTROS Y RENDER)
@@ -1153,6 +1235,37 @@
       els.heroTodayName.textContent = TODAY_OBJ.full;
       renderDayFilterBar();
       loadPromotions();
+
+      /* ---------------------------------------------------------
+         BOTÓN FLOTANTE VOLVER AL INICIO
+         --------------------------------------------------------- */
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+
+      if (backToTopBtn) {
+        function toggleBackToTop() {
+          const shouldShow = window.scrollY > 300;
+          backToTopBtn.classList.toggle('opacity-0', !shouldShow);
+          backToTopBtn.classList.toggle('translate-y-3', !shouldShow);
+          backToTopBtn.classList.toggle('invisible', !shouldShow);
+          backToTopBtn.classList.toggle('pointer-events-none', !shouldShow);
+
+          backToTopBtn.classList.toggle('opacity-100', shouldShow);
+          backToTopBtn.classList.toggle('translate-y-0', shouldShow);
+          backToTopBtn.classList.toggle('visible', shouldShow);
+          backToTopBtn.classList.toggle('pointer-events-auto', shouldShow);
+        }
+
+        window.addEventListener('scroll', toggleBackToTop, { passive: true });
+        toggleBackToTop();
+
+        backToTopBtn.addEventListener('click', () => {
+          const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          window.scrollTo({
+            top: 0,
+            behavior: prefersReduced ? 'auto' : 'smooth',
+          });
+        });
+      }
     })();
   </script>
 </body>
